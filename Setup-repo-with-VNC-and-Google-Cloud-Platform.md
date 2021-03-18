@@ -8,8 +8,8 @@
 
     ```bash
     ~/cubeslam
-    	/src
-    		/ELA-ObjectSLAM
+      /src
+        /ELA-ObjectSLAM
     ```
 
 8. Dataset is located at `/home/datasets` , so all users can have access to it
