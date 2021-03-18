@@ -18,4 +18,5 @@
 11. Run the Chrome-command above
 12. Visit `0.0.0.0`
 13. `source /opt/ros/kinetic/setup.bash`
-14. Now you can do amazing things! 🙂
+14. Go to your personal root folder
+15. Now you can do amazing things! 🙂
